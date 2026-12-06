@@ -1,0 +1,20 @@
+{
+  "name": "pydot_ng",
+  "package": "pydot-ng",
+  "version": "1.0.0",
+  "title": "مكتبة pydot_ng — مكتبة pydot_ng للغة APL للغة APL",
+  "description": "مكتبة pydot_ng للغة APL. كلمات عربية للغة APL تلف حزمة pydot_ng.",
+  "entry": "pydot_ng_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pydot-ng"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pydot_ng"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pydot_ng"
+}
