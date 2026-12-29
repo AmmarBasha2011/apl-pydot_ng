@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة pydot_ng للغة APL
 
 مكتبة pydot_ng للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pydot_ng`.
